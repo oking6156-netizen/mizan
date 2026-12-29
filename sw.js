@@ -1,5 +1,5 @@
 // Offline support. Page: network first, saved copy when offline.
-const CACHE = 'purchasing-589d6f6afe';
+const CACHE = 'purchasing-1a0ff95a0c';
 const FILES = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
